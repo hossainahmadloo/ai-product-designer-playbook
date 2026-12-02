@@ -136,15 +136,72 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
   .framework-item.is-active .framework-icon,.framework-item.is-active .step{animation:none!important}
 }
 </style>
+<style id="phase-introduction-styles">
+.phase-intro{margin:34px 0 52px;padding:26px 0 30px;border-top:2px solid var(--swiss-line);border-bottom:1px solid var(--swiss-line)}
+.phase-intro .section-head{margin-bottom:20px}
+.phase-intro-lead{max-width:980px;margin:0 0 22px;padding:16px 18px;border-right:3px solid var(--swiss-green);background:rgba(86,114,93,.055)}
+.phase-intro-index{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--swiss-green)}
+.phase-intro-lead p{margin:7px 0 0;font-size:15px;line-height:1.9}
+.phase-intro-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.phase-intro-card{padding:16px 18px;border:1px solid #b9b8b1;background:transparent;min-width:0}
+.phase-intro-number{font-size:11px;font-weight:800;color:var(--swiss-green)}
+.phase-intro-card h3{margin:7px 0;font-size:17px}
+.phase-intro-card p{margin:0;color:var(--swiss-muted);font-size:13px;line-height:1.9}
+.phase-intro-sequence{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:22px;padding:15px 0;border-top:1px solid var(--swiss-soft);border-bottom:1px solid var(--swiss-soft)}
+.phase-intro-sequence div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.phase-intro-sequence b{font-size:11px;color:var(--swiss-green)}
+.phase-intro-sequence span{font-size:12px;font-weight:700}
+.phase-intro-sequence i{font-style:normal;color:var(--swiss-muted);font-size:16px}
+.phase-intro-note{margin:16px 0 0;font-size:12px;color:var(--swiss-muted)}
+.phase-intro-note b{color:var(--swiss-ink)}
+@media(max-width:850px){.phase-intro-grid{grid-template-columns:1fr}.phase-intro-sequence{flex-wrap:wrap;justify-content:flex-start;gap:10px 14px}.phase-intro-sequence i{display:none}.phase-intro-sequence div{width:calc(33.333% - 10px)}}
+@media(max-width:520px){.phase-intro{margin:26px 0 38px}.phase-intro-sequence div{width:calc(50% - 8px)}.phase-intro-lead p{font-size:13px}}
+</style>
 </head>
 <body><div class="shell" id="legacyHome">
 <aside class="side"><div class="brand"><div class="mark">P</div><div><strong>AI Product Designer</strong><small>PLAYBOOK / 01</small></div></div>
 <div><div class="nav-label">NAVIGATION</div><nav class="nav">
 <a class="active" href="#overview"><span class="num">00</span>نمای کلی</a><a href="#frameworks"><span class="num">01</span>پنج چارچوب اصلی</a><a href="#workflow"><span class="num">02</span>جریان تصمیم‌گیری</a><a href="#technology"><span class="num">03</span>مفاهیم فنی AI</a><a href="#responsibility"><span class="num">04</span>نقش طراح محصول</a><a href="#evidence"><span class="num">05</span>انضباط شواهد</a></nav></div>
-<div class="side-foot">نسخه <b>0.3.9</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
+<div class="side-foot">نسخه <b>0.4.0</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
 <main class="main">
 <div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.3.9 · DEC 2026</div></div>
 <header class="hero" id="overview"><div><div class="eyebrow">FROM PRODUCT PROBLEM TO AI SYSTEM</div><h1>طراحی محصول،<br><span>در عصر AI</span></h1><p>راهنمایی برای طراحان و مدیران محصولی که می‌خواهند از مسئله واقعی شروع کنند، نقش هوش مصنوعی را درست تعریف کنند و تجربه‌ای قابل اعتماد، قابل ارزیابی و قابل دفاع بسازند.</p></div><div class="hero-note"><small>CORE PRINCIPLE / 01</small><strong>اول مسئله، بعد مکانیزم هوش مصنوعی.</strong><p>از انتخاب تکنولوژی شروع نکن. ابتدا مشخص کن چه تصمیم یا کاری باید بهتر شود؛ بعد بررسی کن AI چه نقشی می‌تواند داشته باشد.</p></div><div class="phase-entry"><button type="button" class="phase-entry-btn" onclick="openPhaseDashboard()">ورود به فازها ←</button><span>نسخه جدید Playbook · 0.3.9</span></div></header>
+
+<section id="phase-introduction" class="phase-intro">
+  <div class="section-head">
+    <div><div class="kicker">HOW THE PLAYBOOK WORKS</div><h2>ورود به فازها یعنی چه؟</h2></div>
+    <p>این بخش، مسیر اجرایی Playbook است؛ جایی که مفاهیم را به فعالیت‌های طراحی، تصمیم‌های مستند و خروجی‌های قابل استفاده در پروژه تبدیل می‌کنی.</p>
+  </div>
+  <div class="phase-intro-lead">
+    <span class="phase-intro-index">01 — 05 / END-TO-END PROCESS</span>
+    <p>به‌جای مطالعه پراکنده موضوعات AI، یک مسئله محصول را مرحله‌به‌مرحله جلو می‌بری: از تشخیص مسئله و تعیین ارزش تا تعریف همکاری انسان و AI، مسئولیت ایجنت‌ها، مرز دانش سیستم و در نهایت رفتار و ارزیابی آن.</p>
+  </div>
+  <div class="phase-intro-grid">
+    <article class="phase-intro-card">
+      <span class="phase-intro-number">01</span>
+      <h3>اول چه چیزی می‌بینی؟</h3>
+      <p>یک نمای کلی از پنج فاز. هر کارت هدف فاز، دلیل اهمیت آن، سؤال کلیدی و میزان پیشرفت چهار بخش داخلی را نشان می‌دهد.</p>
+    </article>
+    <article class="phase-intro-card">
+      <span class="phase-intro-number">02</span>
+      <h3>داخل هر فاز چیست؟</h3>
+      <p>با انتخاب یک فاز، وارد صفحه اختصاصی آن می‌شوی. چهار تب مستقل دارد؛ هر تب موضوع، راهنمای انجام کار، تمرین، شواهد، فرضیات، منابع و خروجی مورد انتظار را مشخص می‌کند.</p>
+    </article>
+    <article class="phase-intro-card">
+      <span class="phase-intro-number">03</span>
+      <h3>در پایان چه به دست می‌آوری؟</h3>
+      <p>خروجی هر بخش، یک تصمیم یا سند قابل استفاده است و به مرحله بعدی وصل می‌شود؛ بنابراین در پایان فقط اطلاعات نخوانده‌ای، بلکه اجزای یک تصمیم طراحی منسجم را ساخته‌ای.</p>
+    </article>
+  </div>
+  <div class="phase-intro-sequence">
+    <div><b>فاز ۱</b><span>مسئله و ارزش</span></div><i>→</i>
+    <div><b>فاز ۲</b><span>همکاری انسان و AI</span></div><i>→</i>
+    <div><b>فاز ۳</b><span>مسئولیت ایجنت‌ها</span></div><i>→</i>
+    <div><b>فاز ۴</b><span>مرز دانش</span></div><i>→</i>
+    <div><b>فاز ۵</b><span>رفتار و ارزیابی</span></div>
+  </div>
+  <p class="phase-intro-note"><b>نکته:</b> این مسیر یک چک‌لیست برای تیک زدن سریع نیست. اگر شواهد کافی نداری، باید شکاف داده را ثبت کنی؛ خروجی هر فاز باید ورودی فاز بعدی باشد و در صورت نیاز می‌توانی به تصمیم قبلی برگردی.</p>
+</section>
 
 <section id="workflow"><div class="section-head"><div><div class="kicker">DECISION FLOW</div><h2>جریان کلی کار</h2></div><p>هر مرحله باید ورودی مشخص و خروجی قابل بررسی داشته باشد. خروجی یک مرحله، ورودی مرحله بعدی است.</p></div>
 <div class="flow"><div class="flow-item"><b>۱. مسئله و ارزش</b><span>چه چیزی باید بهتر شود؟</span></div><div class="arrow">←</div><div class="flow-item"><b>۲. همکاری انسان و AI</b><span>چه کسی چه تصمیمی می‌گیرد؟</span></div><div class="arrow">←</div><div class="flow-item"><b>۳. گردش‌کار ایجنتی</b><span>چه کسی چه عملی انجام می‌دهد؟</span></div><div class="arrow">←</div><div class="flow-item"><b>۴. دانش و زمینه</b><span>سیستم بر چه اطلاعاتی تکیه دارد؟</span></div><div class="arrow">←</div><div class="flow-item"><b>۵. رفتار و ارزیابی</b><span>از کجا کیفیت را می‌فهمیم؟</span></div></div>
