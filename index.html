@@ -182,7 +182,7 @@ function renderCards(){cards.innerHTML=frameworks.map((f,i)=>'<div class="framew
 function renderDetail(){const f=frameworks[active];const target=cards.querySelector("#framework-inline-"+active);if(!target)return;let out='<div class="detail-head"><div><div class="kicker">مراحل و خروجی‌های این چارچوب</div><p>'+f.detail+'</p></div></div><div class="steps">';
 f.steps.forEach((s,i)=>{const id=active+"-"+i;out+='<div class="step"><div class="step-top"><h4>'+(i+1)+'. '+s[0]+'</h4><label class="check"><input type="checkbox" data-check="'+id+'" '+(done[id]?"checked":"")+'> انجام شد</label></div><p>'+s[1]+'</p><small>EXPECTED OUTPUT</small><p class="deliver"><b>خروجی:</b> '+s[2]+'</p></div>'});target.innerHTML=out+"</div>";
 target.querySelectorAll("[data-check]").forEach(c=>c.addEventListener("change",()=>{done[c.dataset.check]=c.checked;localStorage.setItem(storageKey,JSON.stringify(done));updateProgress()}))}
-function updateProgress(){const total=frameworks.reduce((n,f)=>n+f.steps.length,0),count=Object.values(done).filter(Boolean).length,p=Math.round(count/total*100);document.getElementById("progressText").textContent=p+"%";document.getElementById("progressBar").style.width=p+"%"}
+function updateProgress(){const total=frameworks.reduce((n,f)=>n+f.steps.length,0),count=Object.values(done).filter(Boolean).length,p=Math.round(count/total*100),text=document.getElementById("progressText"),bar=document.getElementById("progressBar");if(text)text.textContent=p+"%";if(bar)bar.style.width=p+"%"}
 renderCards();updateProgress();
 document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>{document.querySelectorAll(".nav a").forEach(x=>x.classList.remove("active"));a.classList.add("active")}));
 </script>
