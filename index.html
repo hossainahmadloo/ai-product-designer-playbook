@@ -137,6 +137,23 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 }
 </style>
 <style id="phase-introduction-styles">
+.phase-intro{position:relative;margin:42px 0 58px;padding:30px 30px 26px;border:1px solid #9eaa9d;border-top:4px solid var(--swiss-green);background:#f1f4ef}
+.phase-intro:before{content:"";position:absolute;top:-4px;right:0;width:92px;height:4px;background:var(--swiss-green)}
+.phase-intro .section-head{align-items:flex-start}
+.phase-intro .section-head h2{max-width:560px}
+.phase-intro .kicker{color:var(--swiss-green)}
+.phase-intro-lead{background:rgba(86,114,93,.09);border-right:3px solid var(--swiss-green)}
+.phase-intro-card{background:rgba(255,255,255,.55);border-color:#c3cbc0}
+.phase-intro-sequence{border-color:#cbd2c8}
+.phase-intro-action{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px;padding:18px 20px;background:#e4ebe2;border:1px solid #c1cdbf}
+.phase-intro-action>div{display:flex;flex-direction:column;gap:5px}
+.phase-intro-action strong{font-size:15px;color:var(--swiss-ink)}
+.phase-intro-action span{font-size:12px;line-height:1.8;color:#59665a}
+.phase-intro-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;flex-shrink:0;min-height:46px;padding:11px 22px;border:1px solid #315b3b;border-radius:0;background:#315b3b;color:#fff;font-size:14px;font-weight:800;cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.phase-intro-btn:hover{background:#24482e;border-color:#24482e;transform:translateY(-1px)}
+.phase-intro-btn:focus-visible{outline:3px solid rgba(49,91,59,.28);outline-offset:3px}
+@media(max-width:850px){.phase-intro{padding:24px 20px}.phase-intro-action{align-items:stretch;flex-direction:column}.phase-intro-btn{width:100%}}
+@media(max-width:520px){.phase-intro{padding:20px 14px;margin:30px 0 40px}.phase-intro-action{padding:15px}}
 .phase-intro{margin:34px 0 52px;padding:26px 0 30px;border-top:2px solid var(--swiss-line);border-bottom:1px solid var(--swiss-line)}
 .phase-intro .section-head{margin-bottom:20px}
 .phase-intro-lead{max-width:980px;margin:0 0 22px;padding:16px 18px;border-right:3px solid var(--swiss-green);background:rgba(86,114,93,.055)}
@@ -162,10 +179,10 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 <aside class="side"><div class="brand"><div class="mark">P</div><div><strong>AI Product Designer</strong><small>PLAYBOOK / 01</small></div></div>
 <div><div class="nav-label">NAVIGATION</div><nav class="nav">
 <a class="active" href="#overview"><span class="num">00</span>نمای کلی</a><a href="#frameworks"><span class="num">01</span>پنج چارچوب اصلی</a><a href="#workflow"><span class="num">02</span>جریان تصمیم‌گیری</a><a href="#technology"><span class="num">03</span>مفاهیم فنی AI</a><a href="#responsibility"><span class="num">04</span>نقش طراح محصول</a><a href="#evidence"><span class="num">05</span>انضباط شواهد</a></nav></div>
-<div class="side-foot">نسخه <b>0.4.0</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
+<div class="side-foot">نسخه <b>0.4.1</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
 <main class="main">
-<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.3.9 · DEC 2026</div></div>
-<header class="hero" id="overview"><div><div class="eyebrow">FROM PRODUCT PROBLEM TO AI SYSTEM</div><h1>طراحی محصول،<br><span>در عصر AI</span></h1><p>راهنمایی برای طراحان و مدیران محصولی که می‌خواهند از مسئله واقعی شروع کنند، نقش هوش مصنوعی را درست تعریف کنند و تجربه‌ای قابل اعتماد، قابل ارزیابی و قابل دفاع بسازند.</p></div><div class="hero-note"><small>CORE PRINCIPLE / 01</small><strong>اول مسئله، بعد مکانیزم هوش مصنوعی.</strong><p>از انتخاب تکنولوژی شروع نکن. ابتدا مشخص کن چه تصمیم یا کاری باید بهتر شود؛ بعد بررسی کن AI چه نقشی می‌تواند داشته باشد.</p></div><div class="phase-entry"><button type="button" class="phase-entry-btn" onclick="openPhaseDashboard()">ورود به فازها ←</button><span>نسخه جدید Playbook · 0.3.9</span></div></header>
+<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.4.1 · DEC 2026</div></div>
+<header class="hero" id="overview"><div><div class="eyebrow">FROM PRODUCT PROBLEM TO AI SYSTEM</div><h1>طراحی محصول،<br><span>در عصر AI</span></h1><p>راهنمایی برای طراحان و مدیران محصولی که می‌خواهند از مسئله واقعی شروع کنند، نقش هوش مصنوعی را درست تعریف کنند و تجربه‌ای قابل اعتماد، قابل ارزیابی و قابل دفاع بسازند.</p></div><div class="hero-note"><small>CORE PRINCIPLE / 01</small><strong>اول مسئله، بعد مکانیزم هوش مصنوعی.</strong><p>از انتخاب تکنولوژی شروع نکن. ابتدا مشخص کن چه تصمیم یا کاری باید بهتر شود؛ بعد بررسی کن AI چه نقشی می‌تواند داشته باشد.</p></div></header>
 
 <section id="phase-introduction" class="phase-intro">
   <div class="section-head">
@@ -201,6 +218,7 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
     <div><b>فاز ۵</b><span>رفتار و ارزیابی</span></div>
   </div>
   <p class="phase-intro-note"><b>نکته:</b> این مسیر یک چک‌لیست برای تیک زدن سریع نیست. اگر شواهد کافی نداری، باید شکاف داده را ثبت کنی؛ خروجی هر فاز باید ورودی فاز بعدی باشد و در صورت نیاز می‌توانی به تصمیم قبلی برگردی.</p>
+  <div class="phase-intro-action"><div><strong>آماده‌ای مسیر طراحی را شروع کنی؟</strong><span>از فاز اول آغاز کن؛ خروجی هر مرحله، مبنای تصمیم مرحله بعد خواهد بود.</span></div><button type="button" class="phase-intro-btn" onclick="openPhaseDashboard()">ورود به فازها <span aria-hidden="true">←</span></button></div>
 </section>
 
 <section id="workflow"><div class="section-head"><div><div class="kicker">DECISION FLOW</div><h2>جریان کلی کار</h2></div><p>هر مرحله باید ورودی مشخص و خروجی قابل بررسی داشته باشد. خروجی یک مرحله، ورودی مرحله بعدی است.</p></div>
