@@ -292,7 +292,7 @@ function openPhaseDashboard(){
   dash.style.display="block";
   view.classList.remove("route-active");
   view.style.display="none";
-  setPhaseRoute("dashboard");
+  history.replaceState(null,"","#phases");
   renderPhaseOverview();
   window.scrollTo(0,0);
 }
