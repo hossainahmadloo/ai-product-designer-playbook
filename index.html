@@ -191,7 +191,7 @@ function renderPhaseOverview(){
   el.innerHTML=phases.map((phase,i)=>{
     const done=phase.tabs.filter((t,j)=>p[i+"-"+j]).length;
     const pct=Math.round(done/phase.tabs.length*100);
-    return '<button type="button" class="phase-overview-card" onclick="navigate('#phase-'+(i+1))">'+
+    return '<button type="button" class="phase-overview-card" onclick="openPhase('+i+')">'+
       '<span class="phase-no">PHASE 0'+(i+1)+'</span>'+
       '<h2>'+phase.fa+'</h2>'+
       '<p>'+phase.desc+'</p>'+
@@ -203,14 +203,17 @@ function renderPhaseOverview(){
 function openPhase(i){if(phases[i])navigate("#phase-"+(i+1))}
 function routeFromHash(){
   const hash=window.location.hash||"#home";
-  if(hash==="#home"||hash==="#phases"||/^#phase-\d+$/.test(hash)){setViewState(hash);return}
-  navigate("#home");
+  const match=hash.match(/^#phase-(\d+)$/);
+  const validPhase=match&&Number(match[1])>=1&&Number(match[1])<=phases.length;
+  if(hash==="#home"||hash==="#phases"||validPhase){setViewState(hash);return}
+  if(hash!=="#home")navigate("#home");
 }
 window.addEventListener("hashchange",routeFromHash);
 window.addEventListener("popstate",routeFromHash);
-function renderTabs(){const p=phases[activePhase];document.getElementById("tabList").innerHTML=p.tabs.map((t,i)=>'<button class="tab '+(i===activeTab?'selected':'')+'" onclick="selectTab('+i+')">'+t.t+'<small>'+t.sub+'</small></button>').join("");document.getElementById("tabContent").innerHTML=p.tabs.map((t,i)=>{const done=!!getProgress()[activePhase+"-"+i];return '<article class="tab-panel '+(i===activeTab?'selected':'')+'"><h2>'+t.t+' — '+t.sub+'</h2><p class="lead">'+t.intro+'</p><div class="concept-tags">'+(concepts[activePhase]||[]).map(x=>'<span class="concept-tag">'+x+'</span>').join("")+'</div><div class="two">'+t.blocks.map(b=>'<div class="info"><h4>'+b[0]+'</h4><p>'+b[1]+'</p></div>').join("")+'</div><h3>شواهد و منطق طراحی</h3><div class="fact"><b>{Fact / واقعیت مستند}</b><br>'+t.fact+'</div><div class="logic">'+t.logic+'</div><div class="assumption">'+t.assumption+'</div><h3>تمرین طراح محصول</h3>'+t.exercise.map((x,j)=>'<label class="task"><input type="checkbox" '+(done?'':'')+' onchange="toggleTask('+activePhase+','+i+',this.checked)"><span>'+x+'</span></label>').join("")+'<h3>خروجی مورد انتظار</h3><div class="deliver">'+t.output.map(x=>'<div>'+x+'</div>').join("")+'</div><div class="dependency"><strong>Dependency / وابستگی‌ها</strong><p>'+t.dep+'</p></div><h3>منابع و مطالعه بیشتر</h3><ul class="sources">'+t.src.map(s=>'<li><a href="'+sources[s].url+'" target="_blank" rel="noopener">'+sources[s].name+'</a> — '+sources[s].why+'</li>').join("")+'</ul><div style="margin-top:16px"><label class="task"><input type="checkbox" '+(done?'checked':'')+' onchange="toggleTask('+activePhase+','+i+',this.checked)"><span><b>این بخش را تکمیل‌شده علامت بزن</b><br><small class="muted">فقط زمانی علامت بزن که خروجی‌های مورد انتظار را آماده کرده‌ای.</small></span></label></div></article>'}).join("");updatePhaseProgress()}
+function renderTabs(){const p=phases[activePhase];document.getElementById("tabList").innerHTML=p.tabs.map((t,i)=>'<button class="tab '+(i===activeTab?'selected':'')+'" onclick="selectTab('+i+')">'+t.t+'<small>'+t.sub+'</small></button>').join("");document.getElementById("tabContent").innerHTML=p.tabs.map((t,i)=>{const progress=getProgress(),done=!!progress[activePhase+"-"+i];return '<article class="tab-panel '+(i===activeTab?'selected':'')+'"><h2>'+t.t+' — '+t.sub+'</h2><p class="lead">'+t.intro+'</p><div class="concept-tags">'+(concepts[activePhase]||[]).map(x=>'<span class="concept-tag">'+x+'</span>').join("")+'</div><div class="two">'+t.blocks.map(b=>'<div class="info"><h4>'+b[0]+'</h4><p>'+b[1]+'</p></div>').join("")+'</div><h3>شواهد و منطق طراحی</h3><div class="fact"><b>{Fact / واقعیت مستند}</b><br>'+t.fact+'</div><div class="logic">'+t.logic+'</div><div class="assumption">'+t.assumption+'</div><h3>تمرین طراح محصول</h3>'+t.exercise.map((x,j)=>'<label class="task"><input type="checkbox" '+(progress[activePhase+"-"+i+"-task-"+j]?'checked':'')+' onchange="toggleExercise('+activePhase+','+i+','+j+',this.checked)"><span>'+x+'</span></label>').join("")+'<h3>خروجی مورد انتظار</h3><div class="deliver">'+t.output.map(x=>'<div>'+x+'</div>').join("")+'</div><div class="dependency"><strong>Dependency / وابستگی‌ها</strong><p>'+t.dep+'</p></div><h3>منابع و مطالعه بیشتر</h3><ul class="sources">'+t.src.map(s=>'<li><a href="'+sources[s].url+'" target="_blank" rel="noopener">'+sources[s].name+'</a> — '+sources[s].why+'</li>').join("")+'</ul><div style="margin-top:16px"><label class="task"><input type="checkbox" '+(done?'checked':'')+' onchange="toggleTask('+activePhase+','+i+',this.checked)"><span><b>این بخش را تکمیل‌شده علامت بزن</b><br><small class="muted">فقط زمانی علامت بزن که خروجی‌های مورد انتظار را آماده کرده‌ای.</small></span></label></div></article>'}).join("");updatePhaseProgress()}
 function selectTab(i){activeTab=i;renderTabs()}
 function toggleTask(p,t,v){const x=getProgress();if(v)x[p+"-"+t]=true;else delete x[p+"-"+t];saveProgress(x);renderTabs();renderDashboard()}
+function toggleExercise(p,t,j,v){const x=getProgress(),k=p+"-"+t+"-task-"+j;if(v)x[k]=true;else delete x[k];saveProgress(x);renderTabs()}
 function updatePhaseProgress(){const p=phases[activePhase],done=p.tabs.filter((t,i)=>getProgress()[activePhase+"-"+i]).length,pc=Math.round(done/p.tabs.length*100);document.getElementById("phaseBar").style.width=pc+"%";document.getElementById("phaseProgress").textContent=done+" از "+p.tabs.length+" بخش تکمیل";document.getElementById("phaseStatus").textContent=pc===100?"تکمیل‌شده":pc===0?"شروع‌نشده":"در حال انجام"}
 function resetProgress(){if(confirm("تمام پیشرفت ذخیره‌شده در این مرورگر پاک شود؟")){localStorage.removeItem(key);renderDashboard();if(document.getElementById("phaseView").classList.contains("route-active"))renderTabs()}}
 </script><script>renderDashboard();routeFromHash();</script></body></html>
