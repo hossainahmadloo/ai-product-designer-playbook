@@ -294,7 +294,7 @@ function renderPhaseOverview(){
   el.innerHTML=phases.map((phase,i)=>{
     const done=phase.tabs.filter((t,j)=>p[i+"-"+j]).length;
     const pct=Math.round(done/phase.tabs.length*100);
-    return '<button type="button" class="phase-overview-card" onclick="openPhase('+i+')">'+
+    return '<button type="button" class="phase-overview-card" onclick="navigate('#phase-'+(i+1))">'+
       '<span class="phase-no">PHASE 0'+(i+1)+'</span>'+
       '<h2>'+phase.fa+'</h2>'+
       '<p>'+phase.desc+'</p>'+
