@@ -60,14 +60,90 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 @media(max-width:950px){.phase-scope .phase-layout{grid-template-columns:1fr;gap:24px}.phase-scope .tab-list{position:static;display:flex;flex-direction:row;overflow:auto}.phase-scope .tab{min-width:220px;border-left:1px solid var(--swiss-line)}.phase-scope .two{grid-template-columns:1fr}.phase-scope .info{border-left:0;border-bottom:1px solid var(--swiss-line)}.phase-scope .info:last-child{border-bottom:0}}
 @media(max-width:700px){.phase-scope{font-size:18px}.phase-scope .stats{grid-template-columns:1fr 1fr}.phase-scope .stat{border-left:0;border-bottom:1px solid var(--swiss-line)}.phase-scope .stat:nth-child(odd){border-left:1px solid var(--swiss-line)}.phase-scope .phase-grid{grid-template-columns:1fr}.phase-scope .phase-card{border-left:0}.phase-scope .phase-hero{grid-template-columns:1fr}.phase-scope .deliver{grid-template-columns:1fr}.phase-scope .deliver div,.phase-scope .deliver div:nth-child(2n){border-left:0;border-bottom:1px solid var(--swiss-line)}}
 @media(max-width:520px){.phase-scope .shell{padding:20px 16px 50px}.phase-scope .hero h1{font-size:38px}.phase-scope .phase-hero h1{font-size:29px}.phase-scope .content h2{font-size:25px}.phase-scope .tab{min-width:190px}}
-</style><style id="v031-entry-fix">.phase-dashboard{display:block}.phase-overview-head{padding:20px 0 30px;border-bottom:2px solid var(--swiss-line)}.phase-overview-head h1{font-size:clamp(38px,5vw,64px);line-height:1.15;margin:8px 0 14px;font-weight:800;letter-spacing:-.05em}.phase-overview-head p{font-size:18px;color:var(--swiss-muted);max-width:850px;margin:0;line-height:2}.phase-overview-grid{display:grid;grid-template-columns:repeat(2,1fr)}.phase-overview-card{min-height:220px;padding:26px 24px;border:0;border-bottom:1px solid var(--swiss-line);border-left:1px solid var(--swiss-line);background:transparent;cursor:pointer;text-align:right}.phase-overview-card:nth-child(odd){border-left:0}.phase-overview-card:hover{background:#ebeae4}.phase-overview-card .phase-no{font:700 13px Inter,sans-serif;color:var(--swiss-red)}.phase-overview-card h2{font-size:25px;margin:20px 0 6px;line-height:1.35}.phase-overview-card p{font-size:16px;color:var(--swiss-muted);line-height:1.9;margin:0}.phase-overview-card .phase-question{margin-top:22px;padding-top:12px;border-top:1px solid var(--swiss-line);font-size:14px;font-weight:700}.phase-overview-foot{padding-top:24px}.phase-overview-foot .btn{border:1px solid var(--swiss-line);border-radius:0;background:transparent;color:var(--swiss-ink);padding:10px 15px;font-size:14px}@media(max-width:700px){.phase-overview-grid{grid-template-columns:1fr}.phase-overview-card{border-left:0}.phase-overview-card h2{font-size:23px}}.phase-overview-progress{display:flex;justify-content:space-between;margin-top:16px;padding-top:10px;border-top:1px solid var(--swiss-line);font:600 12px Inter,sans-serif;color:var(--swiss-muted)}.phase-entry .phase-entry-btn{border:1px solid #171717;border-radius:0;padding:11px 17px;background:#111;color:#fff;font-weight:800;font-size:14px;cursor:pointer}.phase-entry .phase-entry-btn:hover{background:#e1261c;border-color:#e1261c}</style></head>
+</style><style id="v031-entry-fix">.phase-dashboard{display:block}.phase-overview-head{padding:20px 0 30px;border-bottom:2px solid var(--swiss-line)}.phase-overview-head h1{font-size:clamp(38px,5vw,64px);line-height:1.15;margin:8px 0 14px;font-weight:800;letter-spacing:-.05em}.phase-overview-head p{font-size:18px;color:var(--swiss-muted);max-width:850px;margin:0;line-height:2}.phase-overview-grid{display:grid;grid-template-columns:repeat(2,1fr)}.phase-overview-card{min-height:220px;padding:26px 24px;border:0;border-bottom:1px solid var(--swiss-line);border-left:1px solid var(--swiss-line);background:transparent;cursor:pointer;text-align:right}.phase-overview-card:nth-child(odd){border-left:0}.phase-overview-card:hover{background:#ebeae4}.phase-overview-card .phase-no{font:700 13px Inter,sans-serif;color:var(--swiss-red)}.phase-overview-card h2{font-size:25px;margin:20px 0 6px;line-height:1.35}.phase-overview-card p{font-size:16px;color:var(--swiss-muted);line-height:1.9;margin:0}.phase-overview-card .phase-question{margin-top:22px;padding-top:12px;border-top:1px solid var(--swiss-line);font-size:14px;font-weight:700}.phase-overview-foot{padding-top:24px}.phase-overview-foot .btn{border:1px solid var(--swiss-line);border-radius:0;background:transparent;color:var(--swiss-ink);padding:10px 15px;font-size:14px}@media(max-width:700px){.phase-overview-grid{grid-template-columns:1fr}.phase-overview-card{border-left:0}.phase-overview-card h2{font-size:23px}}.phase-overview-progress{display:flex;justify-content:space-between;margin-top:16px;padding-top:10px;border-top:1px solid var(--swiss-line);font:600 12px Inter,sans-serif;color:var(--swiss-muted)}.phase-entry .phase-entry-btn{border:1px solid #171717;border-radius:0;padding:11px 17px;background:#111;color:#fff;font-weight:800;font-size:14px;cursor:pointer}.phase-entry .phase-entry-btn:hover{background:#e1261c;border-color:#e1261c}</style>
+<style id="framework-highlight-motion">
+/* Refined selection: quiet editorial emphasis instead of a heavy red block */
+.framework-item{
+  position:relative;
+  border:1px solid transparent;
+  border-radius:5px;
+  background:transparent;
+  transition:
+    background-color .38s cubic-bezier(.2,.7,.2,1),
+    border-color .38s cubic-bezier(.2,.7,.2,1),
+    box-shadow .38s cubic-bezier(.2,.7,.2,1);
+}
+.framework-item.is-active{
+  border:1px solid rgba(181,54,45,.32);
+  background:#f6f4ee;
+  box-shadow:0 8px 24px rgba(27,25,20,.055);
+  animation:frameworkSelect .42s cubic-bezier(.2,.75,.25,1) both;
+}
+.framework-item .framework{
+  border-color:transparent;
+  background:transparent;
+  transform:none;
+  transition:background-color .32s ease,border-color .32s ease;
+}
+.framework-item .framework:hover{
+  border-color:transparent;
+  background:rgba(20,20,20,.025);
+  transform:none;
+}
+.framework-item.is-active .framework{
+  background:transparent;
+}
+.framework-item.is-active .framework-inline-detail{
+  border-top:1px solid rgba(40,40,40,.13);
+  animation:frameworkReveal .48s cubic-bezier(.2,.7,.2,1) both;
+}
+.framework-item.is-active .framework-icon{
+  animation:frameworkIconPop .42s cubic-bezier(.2,.8,.25,1) both;
+}
+.framework-icon{
+  transition:background-color .32s ease,color .32s ease,border-color .32s ease,transform .32s ease;
+}
+.framework-item.is-active .framework-toggle{
+  color:var(--swiss-red);
+}
+.framework-item.is-active .step{
+  animation:frameworkStepIn .42s cubic-bezier(.2,.7,.2,1) both;
+}
+.framework-item.is-active .step:nth-child(2){animation-delay:.035s}
+.framework-item.is-active .step:nth-child(3){animation-delay:.07s}
+.framework-item.is-active .step:nth-child(4){animation-delay:.105s}
+.framework-item.is-active .step:nth-child(5){animation-delay:.14s}
+@keyframes frameworkSelect{
+  from{opacity:.82;transform:translateY(5px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes frameworkReveal{
+  from{opacity:0;transform:translateY(-8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes frameworkIconPop{
+  0%{transform:scale(.88)}
+  65%{transform:scale(1.07)}
+  100%{transform:scale(1)}
+}
+@keyframes frameworkStepIn{
+  from{opacity:0;transform:translateY(7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .framework-item,.framework-icon,.framework-item .framework{transition:none!important}
+  .framework-item.is-active,.framework-item.is-active .framework-inline-detail,
+  .framework-item.is-active .framework-icon,.framework-item.is-active .step{animation:none!important}
+}
+</style>
+</head>
 <body><div class="shell" id="legacyHome">
 <aside class="side"><div class="brand"><div class="mark">P</div><div><strong>AI Product Designer</strong><small>PLAYBOOK / 01</small></div></div>
 <div><div class="nav-label">NAVIGATION</div><nav class="nav">
 <a class="active" href="#overview"><span class="num">00</span>نمای کلی</a><a href="#frameworks"><span class="num">01</span>پنج چارچوب اصلی</a><a href="#workflow"><span class="num">02</span>جریان تصمیم‌گیری</a><a href="#technology"><span class="num">03</span>مفاهیم فنی AI</a><a href="#responsibility"><span class="num">04</span>نقش طراح محصول</a><a href="#evidence"><span class="num">05</span>انضباط شواهد</a></nav></div>
-<div class="side-foot">نسخه <b>0.3.6</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
+<div class="side-foot">نسخه <b>0.3.7</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
 <main class="main">
-<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.3.6 · DEC 2026</div></div>
+<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.3.7 · DEC 2026</div></div>
 <header class="hero" id="overview"><div><div class="eyebrow">FROM PRODUCT PROBLEM TO AI SYSTEM</div><h1>طراحی محصول،<br><span>در عصر AI</span></h1><p>راهنمایی برای طراحان و مدیران محصولی که می‌خواهند از مسئله واقعی شروع کنند، نقش هوش مصنوعی را درست تعریف کنند و تجربه‌ای قابل اعتماد، قابل ارزیابی و قابل دفاع بسازند.</p></div><div class="hero-note"><small>CORE PRINCIPLE / 01</small><strong>اول مسئله، بعد مکانیزم هوش مصنوعی.</strong><p>از انتخاب تکنولوژی شروع نکن. ابتدا مشخص کن چه تصمیم یا کاری باید بهتر شود؛ بعد بررسی کن AI چه نقشی می‌تواند داشته باشد.</p></div><div class="phase-entry"><button type="button" class="phase-entry-btn" onclick="openPhaseDashboard()">ورود به فازها ←</button><span>نسخه جدید Playbook · 0.3.4</span></div></header>
 <div class="stats"><div class="stat"><b>05</b><span>چارچوب پیشنهادی</span></div><div class="stat"><b>01 → 05</b><span>مسیر یادگیری و طراحی</span></div><div class="stat"><b id="progressText">0%</b><span>پیشرفت چک‌لیست شخصی تو</span><div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div></div></div>
 <section id="frameworks"><div class="section-head"><div><div class="kicker">THE FRAMEWORK MAP</div><h2>پنج چارچوب اصلی</h2></div><p>این پنج مورد نقشه‌ای پیشنهادی برای سازمان‌دهی دانش و تصمیم‌های طراحی‌اند؛ نام‌گذاری و ترتیب آن‌ها یک مدل ترکیبی است، نه فریم‌ورک‌های استاندارد و تثبیت‌شده صنعت.</p></div><div class="frameworks" id="frameworkCards"></div></section>
