@@ -75,8 +75,8 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 }
 .framework-item.is-active{
   border:1px solid rgba(181,54,45,.32);
-  background:#f6f4ee;
-  box-shadow:0 8px 24px rgba(27,25,20,.055);
+  background:transparent;
+  box-shadow:0 0 0 1px rgba(181,54,45,.035);
   animation:frameworkSelect .42s cubic-bezier(.2,.75,.25,1) both;
 }
 .framework-item .framework{
@@ -141,9 +141,9 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 <aside class="side"><div class="brand"><div class="mark">P</div><div><strong>AI Product Designer</strong><small>PLAYBOOK / 01</small></div></div>
 <div><div class="nav-label">NAVIGATION</div><nav class="nav">
 <a class="active" href="#overview"><span class="num">00</span>نمای کلی</a><a href="#frameworks"><span class="num">01</span>پنج چارچوب اصلی</a><a href="#workflow"><span class="num">02</span>جریان تصمیم‌گیری</a><a href="#technology"><span class="num">03</span>مفاهیم فنی AI</a><a href="#responsibility"><span class="num">04</span>نقش طراح محصول</a><a href="#evidence"><span class="num">05</span>انضباط شواهد</a></nav></div>
-<div class="side-foot">نسخه <b>0.3.7</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
+<div class="side-foot">نسخه <b>0.3.8</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
 <main class="main">
-<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.3.7 · DEC 2026</div></div>
+<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.3.8 · DEC 2026</div></div>
 <header class="hero" id="overview"><div><div class="eyebrow">FROM PRODUCT PROBLEM TO AI SYSTEM</div><h1>طراحی محصول،<br><span>در عصر AI</span></h1><p>راهنمایی برای طراحان و مدیران محصولی که می‌خواهند از مسئله واقعی شروع کنند، نقش هوش مصنوعی را درست تعریف کنند و تجربه‌ای قابل اعتماد، قابل ارزیابی و قابل دفاع بسازند.</p></div><div class="hero-note"><small>CORE PRINCIPLE / 01</small><strong>اول مسئله، بعد مکانیزم هوش مصنوعی.</strong><p>از انتخاب تکنولوژی شروع نکن. ابتدا مشخص کن چه تصمیم یا کاری باید بهتر شود؛ بعد بررسی کن AI چه نقشی می‌تواند داشته باشد.</p></div><div class="phase-entry"><button type="button" class="phase-entry-btn" onclick="openPhaseDashboard()">ورود به فازها ←</button><span>نسخه جدید Playbook · 0.3.4</span></div></header>
 <div class="stats"><div class="stat"><b>05</b><span>چارچوب پیشنهادی</span></div><div class="stat"><b>01 → 05</b><span>مسیر یادگیری و طراحی</span></div><div class="stat"><b id="progressText">0%</b><span>پیشرفت چک‌لیست شخصی تو</span><div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div></div></div>
 <section id="frameworks"><div class="section-head"><div><div class="kicker">THE FRAMEWORK MAP</div><h2>پنج چارچوب اصلی</h2></div><p>این پنج مورد نقشه‌ای پیشنهادی برای سازمان‌دهی دانش و تصمیم‌های طراحی‌اند؛ نام‌گذاری و ترتیب آن‌ها یک مدل ترکیبی است، نه فریم‌ورک‌های استاندارد و تثبیت‌شده صنعت.</p></div><div class="frameworks" id="frameworkCards"></div></section>
