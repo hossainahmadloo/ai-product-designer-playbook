@@ -688,6 +688,7 @@ function moveOverviewPage(direction){
 }
 function routeFromHash(){
   const hash=window.location.hash||"#home";
+  if(hash==="#phase-4-rag"){setViewState("#phase-4");selectTab(2);const rag=document.getElementById("ragDeepDive");if(rag)rag.scrollIntoView({behavior:"smooth",block:"start"});return;}
   const match=hash.match(/^#phase-(\d+)$/);
   const validPhase=match&&Number(match[1])>=1&&Number(match[1])<=phases.length;
   const anchorId=hash.slice(1);
