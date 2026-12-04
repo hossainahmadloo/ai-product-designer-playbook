@@ -19,6 +19,23 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 .footer{border-top:1px solid var(--line);padding-top:20px;color:#758197;font-size:10px;display:flex;justify-content:space-between;gap:12px}
 @media(max-width:850px){.shell{grid-template-columns:1fr}.side{position:relative;top:auto;height:auto;min-height:0;max-height:none;overflow:visible;border:0;border-bottom:1px solid var(--line);padding:12px 15px}.side>div:nth-child(2){min-height:0;width:100%}.side .nav{display:flex;max-height:none;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;padding:2px 0 7px;scrollbar-width:thin}.nav-label,.side-foot{display:none}.nav a{white-space:nowrap;flex:0 0 auto}.main{padding-top:20px}.hero{grid-template-columns:1fr}.hero-note{max-width:470px}}
 @media(max-width:600px){.frameworks,.steps,.two-col{grid-template-columns:1fr}.tech-grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:5px}.hero h1{font-size:38px}.matrix{font-size:9px}.matrix th,.matrix td{padding:8px 6px}.footer{display:block}.footer span{display:block;margin:4px 0}}
+</style><style id="overview-page-layout">
+.main.overview-paged>#overview:not(.is-current),
+.main.overview-paged>section:not(.is-current){display:none!important}
+.main.overview-paged>#overview.is-current,
+.main.overview-paged>section.is-current{display:block!important}
+.overview-page-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0 12px;border-bottom:1px solid var(--line);color:var(--muted);font-size:11px}
+.overview-page-meta span:last-child{font:11px 'DM Mono';direction:ltr;color:var(--accent)}
+.main.overview-paged>#overview.is-current,.main.overview-paged>section.is-current{margin-top:24px;margin-bottom:24px;min-height:min(68vh,760px)}
+.overview-pager{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;margin:18px 0 30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.overview-pager[hidden]{display:none!important}
+.overview-pager>span{font-size:10px;color:var(--muted);text-align:center}
+.pager-button{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 14px;border-radius:8px;font:inherit;font-size:11px;cursor:pointer;white-space:nowrap}
+.pager-button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.pager-button.primary{background:#26351f;border-color:#526c3b;color:var(--accent)}
+.pager-button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:850px){.main.overview-paged>#overview.is-current,.main.overview-paged>section.is-current{min-height:0}.overview-pager{position:relative;gap:7px}.pager-button{padding:8px 10px}.overview-pager>span{font-size:9px}}
+@media(max-width:480px){.overview-page-meta{font-size:10px}.overview-pager>span{display:none}.overview-pager{justify-content:space-between}}
 </style><style>.phase-entry{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.phase-entry button{border:0;border-radius:8px;padding:10px 18px;background:#27834b;color:#fff;font-weight:800;cursor:pointer;transition:background .18s,transform .18s}.phase-entry button:hover{background:#1f6f3e;transform:translateY(-1px)}.phase-entry button:focus-visible{outline:3px solid rgba(39,131,75,.3);outline-offset:3px}.phase-entry span{font-size:10px;color:var(--muted)}</style><style>.phase-scope :root{--bg:#0d1018;--panel:#151a26;--panel2:#1b2231;--line:#2a3447;--text:#edf1f8;--muted:#9ba8bb;--accent:#9b8cff;--cyan:#6bd6d0;--yellow:#f3c878;--green:#80d6a5;--red:#f18f9b}.phase-scope *{box-sizing:border-box}.phase-scope body{margin:0;background:radial-gradient(circle at 75% -10%,#252447 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.85}.phase-scope button, .phase-scope a{font:inherit}.phase-scope a{color:var(--cyan);text-decoration:none}.phase-scope a:hover{text-decoration:underline}.phase-scope .shell{max-width:1440px;margin:auto;padding:26px}.phase-scope .top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:26px}.phase-scope .brand{display:flex;align-items:center;gap:12px}.phase-scope .mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--accent),#4e9fbd);display:grid;place-items:center;font-weight:bold;color:#0c1020}.phase-scope .brand small, .phase-scope .muted{color:var(--muted)}.phase-scope .top-actions{display:flex;gap:8px;align-items:center}.phase-scope .btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:10px;padding:8px 13px;cursor:pointer}.phase-scope .btn:hover, .phase-scope .btn.active{border-color:var(--accent);background:#292743}.phase-scope .eyebrow{font-size:12px;color:var(--cyan);letter-spacing:.04em}.phase-scope .hero{padding:30px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#1b2030,#171a2a);margin-bottom:20px}.phase-scope .hero h1{font-size:clamp(25px,4vw,40px);line-height:1.45;margin:7px 0}.phase-scope .hero p{max-width:850px;color:var(--muted);margin:8px 0}.phase-scope .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.phase-scope .stat, .phase-scope .card, .phase-scope .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px}.phase-scope .stat b{font-size:25px;display:block}.phase-scope .stat span{font-size:12px;color:var(--muted)}.phase-scope .progress{height:8px;background:#30394a;border-radius:9px;overflow:hidden;margin-top:12px}.phase-scope .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--cyan));transition:width .25s}.phase-scope .section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:25px 0 12px}.phase-scope .section-head h2{margin:0;font-size:20px}.phase-scope .section-head p{margin:0;color:var(--muted);font-size:13px}.phase-scope .phase-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.phase-scope .phase-card{position:relative;cursor:pointer;transition:.2s}.phase-scope .phase-card:hover{transform:translateY(-2px);border-color:#7669c8}.phase-scope .phase-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.phase-scope .num{font-size:12px;color:var(--cyan)}.phase-scope .phase-card h3{margin:8px 0 4px;font-size:18px}.phase-scope .phase-card p{color:var(--muted);margin:0;font-size:13px}.phase-scope .phase-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:12px}.phase-scope .pill{border:1px solid var(--line);border-radius:30px;padding:3px 9px;font-size:11px;color:var(--muted)}.phase-scope .pill.done{color:var(--green);border-color:#37644d}.phase-scope .view{display:none}.phase-scope .view.show,.phase-scope.active .view{display:block}.phase-scope .back{margin:0 0 16px}.phase-scope .phase-hero{display:flex;justify-content:space-between;align-items:start;gap:16px;padding:22px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}.phase-scope .phase-hero h1{font-size:27px;margin:3px 0}.phase-scope .phase-hero p{color:var(--muted);margin:4px 0;max-width:800px}.phase-scope .phase-layout{display:grid;grid-template-columns:235px 1fr;gap:14px;margin-top:15px}.phase-scope .tab-list{display:flex;flex-direction:column;gap:7px;align-self:start;position:sticky;top:14px}.phase-scope .tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:11px 13px;border-radius:11px;text-align:right;cursor:pointer}.phase-scope .tab.selected{color:var(--text);border-color:var(--accent);background:#25233e}.phase-scope .tab small{display:block;font-size:11px;opacity:.7}.phase-scope .content{min-width:0}.phase-scope .tab-panel{display:none}.phase-scope .tab-panel.selected{display:block}.phase-scope .content h2{font-size:21px;margin:0 0 6px}.phase-scope .lead{color:var(--muted);margin-top:0}.phase-scope .content h3{font-size:16px;margin:20px 0 7px}.phase-scope .content p, .phase-scope .content li{font-size:14px}.phase-scope .content ul{padding-right:20px}.phase-scope .two{display:grid;grid-template-columns:1fr 1fr;gap:11px}.phase-scope .info{border:1px solid var(--line);border-radius:13px;padding:14px;background:#111722}.phase-scope .info h4{margin:0 0 6px;font-size:13px}.phase-scope .info p{margin:0;color:#c3ccda;font-size:13px}.phase-scope .tag{font-size:11px;color:var(--cyan);display:inline-block;margin-bottom:4px}.phase-scope .logic{border-right:3px solid var(--accent);padding:10px 13px;background:#201e35;border-radius:8px;margin:10px 0;font-size:13px}.phase-scope .fact{border-right:3px solid var(--green);padding:10px 13px;background:#172920;border-radius:8px;margin:10px 0;font-size:13px}.phase-scope .assumption{border-right:3px solid var(--yellow);padding:10px 13px;background:#302819;border-radius:8px;margin:10px 0;font-size:13px}.phase-scope .dependency{border:1px dashed #59647a;border-radius:12px;padding:13px;margin-top:16px}.phase-scope .dependency strong{color:var(--yellow)}.phase-scope .task{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}.phase-scope .task input{accent-color:var(--accent);margin-top:7px;transform:scale(1.15)}.phase-scope .deliver{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.phase-scope .deliver div{background:#111722;border:1px solid var(--line);padding:10px;border-radius:10px;font-size:13px}.phase-scope .sources{font-size:12px;color:var(--muted)}.phase-scope .sources li{margin:6px 0}.phase-scope .sources a{overflow-wrap:anywhere}.phase-scope .footer{margin-top:25px;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:12px}.phase-scope .notice{font-size:12px;color:var(--muted);margin-top:8px}.phase-scope .mobile-tabs{display:none}@media(max-width:850px){.phase-scope .phase-layout{grid-template-columns:1fr}.phase-scope .tab-list{position:static;flex-direction:row;overflow:auto;padding-bottom:5px}.phase-scope .tab{white-space:nowrap;min-width:max-content}.phase-scope .tab small{display:none}.phase-scope .phase-grid{grid-template-columns:1fr}.phase-scope .stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.phase-scope .shell{padding:14px}.phase-scope .top{align-items:flex-start}.phase-scope .top-actions{flex-wrap:wrap;justify-content:end}.phase-scope .hero{padding:20px}.phase-scope .stats{gap:7px}.phase-scope .stat{padding:12px}.phase-scope .two, .phase-scope .deliver{grid-template-columns:1fr}.phase-scope .phase-hero{display:block}.phase-scope .phase-hero h1{font-size:22px}}
 .phase-scope .decision-workflow{margin:22px 0 28px;padding:20px 0;border-top:2px solid var(--swiss-line);border-bottom:1px solid var(--swiss-line)}.phase-scope .decision-banner{border-right:5px solid var(--swiss-red);padding:10px 16px;margin-bottom:16px;background:var(--swiss-paper)}.phase-scope .decision-banner b{font-size:15px}.phase-scope .decision-banner p{font-size:17px;font-weight:700;margin:5px 0}.phase-scope .workflow-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--swiss-line);border-right:1px solid var(--swiss-line)}.phase-scope .workflow-card{padding:14px 16px;border-left:1px solid var(--swiss-line);border-bottom:1px solid var(--swiss-line);background:var(--swiss-paper)}.phase-scope .workflow-card h4,.phase-scope .decision-log h4{margin:0 0 8px;font-size:15px;font-weight:800}.phase-scope .workflow-card ul{margin:0;padding-right:19px}.phase-scope .workflow-card li,.phase-scope .workflow-card p{font-size:14px;line-height:1.8;margin:4px 0;color:var(--swiss-muted)}.phase-scope .workflow-card li b{color:var(--swiss-ink)}.phase-scope .evidence-rules,.phase-scope .decision-log{padding:14px 16px;margin-top:12px;border:1px solid var(--swiss-line);background:var(--swiss-paper)}.phase-scope .evidence-rules>b{font-size:14px}.phase-scope .evidence-rules p,.phase-scope .decision-log p{font-size:13px;color:var(--swiss-muted);margin:6px 0}.phase-scope .evidence-rules strong{color:var(--swiss-red)}@media(max-width:650px){.phase-scope .workflow-grid{grid-template-columns:1fr}.phase-scope .decision-workflow{padding:14px 0}}</style><style>.phase-scope .phase-guide-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--swiss-line);border-right:1px solid var(--swiss-line);margin:14px 0 22px;background:var(--swiss-paper)}.phase-scope .phase-guide-cell{padding:14px 17px;border-left:1px solid var(--swiss-line);border-bottom:1px solid var(--swiss-line)}.phase-scope .phase-guide-cell b{font-size:14px;color:var(--swiss-red)}.phase-scope .phase-guide-cell p{margin:5px 0 0;font-size:14px;line-height:1.9;color:var(--swiss-muted)}.phase-scope .phase-card-why{margin-top:12px;padding-top:10px;border-top:1px solid var(--swiss-line);font-size:13px;color:var(--swiss-muted);line-height:1.8}.phase-scope .phase-card-why b{color:var(--swiss-red)}.phase-scope .learning-guide{margin:20px 0 26px;border:1px solid var(--swiss-line);background:var(--swiss-paper)}.phase-scope .learning-guide-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 17px;border-bottom:1px solid var(--swiss-line);background:#eeede7}.phase-scope .learning-guide-head span{font:11px Inter,sans-serif;letter-spacing:.06em;color:var(--swiss-red);direction:ltr}.phase-scope .learning-guide-head strong{font-size:15px}.phase-scope .learning-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.phase-scope .learning-guide-grid>div{padding:15px 17px;border-left:1px solid var(--swiss-line);border-bottom:1px solid var(--swiss-line)}.phase-scope .learning-guide-grid>div b{font-size:15px;color:var(--swiss-red)}.phase-scope .learning-guide-grid>div p{margin:6px 0 0;font-size:14px;line-height:2;color:var(--swiss-muted)}.phase-scope .learning-guide-use{padding:13px 17px;font-size:14px;line-height:1.9;background:#f0eee8}@media(max-width:650px){.phase-scope .phase-guide-strip,.phase-scope .learning-guide-grid{grid-template-columns:1fr}.phase-scope .learning-guide-head{align-items:flex-start;flex-direction:column}}</style><style id="phase-visibility-fix">.phase-scope[hidden],#legacyHome[hidden]{display:none!important}.phase-scope{display:block!important}.phase-scope.active{min-height:100vh}.phase-scope #phaseDashboard[hidden],.phase-scope #phaseView[hidden]{display:none!important}.phase-scope #phaseDashboard:not([hidden]),.phase-scope #phaseView:not([hidden]){display:block!important}</style>
 <style id="v030-swiss">
@@ -287,11 +304,23 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 </head>
 <body><div class="shell" id="legacyHome">
 <aside class="side"><div class="brand"><div class="mark">P</div><div><strong>AI Product Designer</strong><small>PLAYBOOK / 01</small></div></div>
-<div><div class="nav-label">NAVIGATION</div><nav class="nav">
-<a class="active" href="#overview"><span class="num">00</span>نمای کلی</a><a href="#frameworks"><span class="num">01</span>پنج چارچوب اصلی</a><a href="#workflow"><span class="num">02</span>جریان تصمیم‌گیری</a><a href="#technology"><span class="num">03</span>مفاهیم فنی AI</a><a href="#responsibility"><span class="num">04</span>نقش طراح محصول</a><a href="#evidence"><span class="num">05</span>انضباط شواهد</a></nav></div>
-<div class="side-foot">نسخه <b>0.5.2</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
+<div><div class="nav-label">NAVIGATION</div><nav class="nav" aria-label="ناوبری صفحه‌های نمای کلی">
+<a class="active" href="#overview"><span class="num">00</span>نمای کلی</a>
+<a href="#phase-introduction"><span class="num">01</span>مسیر فازها</a>
+<a href="#workflow"><span class="num">02</span>جریان تصمیم‌گیری</a>
+<a href="#business-scenario"><span class="num">03</span>سناریوی محصول</a>
+<a href="#frameworks"><span class="num">04</span>پنج چارچوب اصلی</a>
+<a href="#technology"><span class="num">05</span>مفاهیم فنی AI</a>
+<a href="#responsibility"><span class="num">06</span>نقش طراح محصول</a>
+<a href="#evidence"><span class="num">07</span>انضباط شواهد</a>
+</nav></div>
+<div class="side-foot">نسخه <b>0.6.0</b> · صفحه اصلی / فازها<br>راهنمای در حال تکامل؛ نه استاندارد قطعی صنعت.</div></aside>
 <main class="main">
-<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.5.2 · DEC 2026</div></div>
+<div class="top"><div class="eyebrow">A PRACTICAL FIELD GUIDE FOR PRODUCT THINKERS</div><div class="version">V 0.6.0 · DEC 2026</div></div>
+<div class="overview-page-meta" aria-live="polite">
+  <span id="overviewPageTitle">نمای کلی</span>
+  <span id="overviewPageCount">01 / 08</span>
+</div>
 <header class="hero" id="overview"><div><div class="eyebrow">FROM PRODUCT PROBLEM TO AI SYSTEM</div><h1>طراحی محصول،<br><span>در عصر AI</span></h1><p>راهنمایی برای طراحان و مدیران محصولی که می‌خواهند از مسئله واقعی شروع کنند، نقش هوش مصنوعی را درست تعریف کنند و تجربه‌ای قابل اعتماد، قابل ارزیابی و قابل دفاع بسازند.</p></div><div class="hero-note"><small>CORE PRINCIPLE / 01</small><strong>اول مسئله، بعد مکانیزم هوش مصنوعی.</strong><p>از انتخاب تکنولوژی شروع نکن. ابتدا مشخص کن چه تصمیم یا کاری باید بهتر شود؛ بعد بررسی کن AI چه نقشی می‌تواند داشته باشد.</p></div></header>
 
 <section id="phase-introduction" class="phase-intro">
@@ -411,6 +440,11 @@ section{scroll-margin-top:24px;margin:52px 0}.section-head{display:flex;justify-
 <section id="evidence"><div class="section-head"><div><div class="kicker">EVIDENCE DISCIPLINE</div><h2>انضباط شواهد</h2></div><p>مدل کاربر نباید با خروجی مدل زبانی اشتباه گرفته شود. منبع و سطح اطمینان هر گزاره را جدا نگه دار.</p></div>
 <table class="matrix"><thead><tr><th>برچسب</th><th>معنا</th><th>نحوه استفاده در تصمیم</th></tr></thead><tbody><tr><td><span class="pill">VERIFIED</span></td><td>شواهد تأییدشده</td><td>قابل اتکا در محدوده منبع و نمونه بررسی‌شده</td></tr><tr><td><span class="pill">INFERRED</span></td><td>استنباط از شواهد</td><td>منطق استنباط باید قابل توضیح و بازبینی باشد</td></tr><tr><td><span class="pill">ASSUMED</span></td><td>فرض پذیرفته‌شده</td><td>باید مالک و برنامه اعتبارسنجی داشته باشد</td></tr><tr><td><span class="pill">MISSING</span></td><td>اطلاعات موجود نیست</td><td>نبود داده را با پاسخ احتمالی AI پر نکن</td></tr><tr><td><span class="pill">CONTRADICTORY</span></td><td>شواهد متناقض</td><td>اختلاف را آشکار کن؛ میانگین‌گیری یا حذف نکن</td></tr></tbody></table>
 <div class="warning"><b>اصل پایه:</b> پیشنهاد AI، شواهد کاربر نیست. تصمیم نهایی انسان نیز باید از خروجی تحلیلی AI جدا و در Decision Log ثبت شود.</div></section>
+<nav class="overview-pager" id="overviewPager" aria-label="پیمایش صفحه‌ها">
+  <button type="button" id="overviewPrev" class="pager-button" onclick="moveOverviewPage(-1)">← صفحه قبل</button>
+  <span id="overviewPagerHint">برای ادامه، صفحه بعد را انتخاب کن</span>
+  <button type="button" id="overviewNext" class="pager-button primary" onclick="moveOverviewPage(1)">صفحه بعد ←</button>
+</nav>
 <footer class="footer"><span>AI Product Designer Playbook · نسخه اولیه 0.1.0</span><span>ساخته‌شده برای یادگیری، نقد و تکامل مستمر</span></footer>
 </main></div>
 <script>
@@ -591,19 +625,72 @@ function renderPhaseOverview(){
   }).join("");
 }
 function openPhase(i){if(phases[i])navigate("#phase-"+(i+1))}
+const overviewPages=[
+  {id:"overview",title:"نمای کلی"},
+  {id:"phase-introduction",title:"معرفی مسیر فازها"},
+  {id:"workflow",title:"جریان تصمیم‌گیری"},
+  {id:"business-scenario",title:"سناریوی کسب‌وکار و محصول"},
+  {id:"frameworks",title:"پنج چارچوب اصلی"},
+  {id:"technology",title:"مفاهیم فنی AI"},
+  {id:"responsibility",title:"مسئولیت طراح محصول"},
+  {id:"evidence",title:"انضباط شواهد"}
+];
+function showOverviewPage(id){
+  const main=document.querySelector("#legacyHome .main");
+  const pageIndex=overviewPages.findIndex(page=>page.id===id);
+  if(!main||pageIndex<0)return;
+  main.classList.add("overview-paged");
+  overviewPages.forEach((page,index)=>{
+    const el=document.getElementById(page.id);
+    if(el)el.classList.toggle("is-current",index===pageIndex);
+  });
+  document.querySelectorAll("#legacyHome .nav a").forEach(link=>{
+    const active=link.getAttribute("href")==="#"+id;
+    link.classList.toggle("active",active);
+    if(active)link.setAttribute("aria-current","page");
+    else link.removeAttribute("aria-current");
+  });
+  const title=document.getElementById("overviewPageTitle");
+  const count=document.getElementById("overviewPageCount");
+  const prev=document.getElementById("overviewPrev");
+  const next=document.getElementById("overviewNext");
+  const hint=document.getElementById("overviewPagerHint");
+  const pager=document.getElementById("overviewPager");
+  if(title)title.textContent=overviewPages[pageIndex].title;
+  if(count)count.textContent=String(pageIndex+1).padStart(2,"0")+" / "+String(overviewPages.length).padStart(2,"0");
+  if(prev){prev.disabled=pageIndex===0;prev.textContent=pageIndex===0?"ابتدای مسیر":"→ صفحه قبل";}
+  if(next){next.disabled=pageIndex===overviewPages.length-1;next.textContent=pageIndex===overviewPages.length-1?"پایان مسیر":"صفحه بعد ←";}
+  if(hint)hint.textContent=pageIndex===overviewPages.length-1?"برای ورود به فازها از دکمه سبز بالای مسیر استفاده کن":"صفحه "+(pageIndex+2)+" از "+overviewPages.length+" در ادامه قرار دارد";
+  if(pager)pager.hidden=false;
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function moveOverviewPage(direction){
+  const current=overviewPages.findIndex(page=>page.id===window.location.hash.slice(1));
+  const nextIndex=Math.max(0,Math.min(overviewPages.length-1,(current<0?0:current)+direction));
+  navigate("#"+overviewPages[nextIndex].id);
+}
 function routeFromHash(){
   const hash=window.location.hash||"#home";
   const match=hash.match(/^#phase-(\d+)$/);
   const validPhase=match&&Number(match[1])>=1&&Number(match[1])<=phases.length;
-  const homeAnchors=["overview","frameworks","workflow","technology","responsibility","evidence"];
   const anchorId=hash.slice(1);
-  if(homeAnchors.includes(anchorId)){
+  if(overviewPages.some(page=>page.id===anchorId)){
     const home=document.getElementById("legacyHome");
     if(home&&home.hidden)setViewState("#home");
-    requestAnimationFrame(()=>document.getElementById(anchorId)?.scrollIntoView({behavior:"smooth",block:"start"}));
+    showOverviewPage(anchorId);
     return;
   }
-  if(hash==="#home"||hash==="#phases"||validPhase){setViewState(hash);return}
+  if(hash==="#home"){
+    setViewState("#home");
+    showOverviewPage("overview");
+    return;
+  }
+  if(hash==="#phases"||validPhase){
+    setViewState(hash);
+    const pager=document.getElementById("overviewPager");
+    if(pager)pager.hidden=true;
+    return;
+  }
   if(hash!=="#home")navigate("#home");
 }
 window.addEventListener("hashchange",routeFromHash);
